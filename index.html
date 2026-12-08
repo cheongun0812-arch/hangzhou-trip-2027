@@ -86,6 +86,18 @@ header.hero{position:relative;min-height:420px;display:flex;align-items:flex-end
 .nophoto{height:170px;display:flex;align-items:center;justify-content:center;font-size:54px;background:linear-gradient(135deg,#e3efe9,#c9e0d5)}
 .credits{font-size:12px;color:var(--mut);columns:2 260px;column-gap:20px;margin-top:8px}
 .credits div{break-inside:avoid;margin-bottom:3px}
+
+.bud{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.bud .card h3{display:flex;justify-content:space-between;align-items:baseline}
+.bud .tot{font-size:26px;color:var(--g);font-weight:800}
+.row{display:flex;align-items:center;gap:8px;font-size:13px;margin:6px 0}
+.row span.n{flex:0 0 64px;color:var(--mut)}
+.row span.b{flex:1;height:10px;background:#e3efe9;border-radius:6px;overflow:hidden}
+.row span.b i{display:block;height:100%;background:linear-gradient(90deg,var(--g2),var(--ac))}
+.row span.v{flex:0 0 64px;text-align:right;font-weight:600}
+.linkbtn{display:inline-block;margin-top:8px;padding:8px 14px;border-radius:10px;background:var(--g);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.best{border:2px solid var(--g2)}
+.ok{background:#e6f4ec;border:1px solid #bfe0cd;border-radius:14px;padding:14px 16px;font-size:14px}
 </style>
 </head>
 <body>
@@ -93,45 +105,56 @@ header.hero{position:relative;min-height:420px;display:flex;align-items:flex-end
 <small>HANGZHOU · 杭州 · TRIP PROPOSAL</small>
 <h1>항저우 3박 4일, 서호에서 쉬엄쉬엄</h1>
 <p>2027년 1월 27일(수) – 30일(토) · 동료 여행 · 비패키지 자유일정 · 현지 로컬 동료 합류</p>
-<div class="chips"><span class="chip">✈ 인천 → 항저우 직항</span><span class="chip">🌡 낮 8~10°C / 밤 1~3°C</span><span class="chip">🍜 동파육 · 서호초어 · 항저우 면요리</span><span class="chip">🧭 하루 2~3개 일정만</span></div>
+<div class="chips"><span class="chip">✈ 인천 → 항저우 직항</span><span class="chip">🌡 낮 8~10°C / 밤 1~3°C</span><span class="chip">🍜 동파육 · 서호초어 · 항저우 면요리</span><span class="chip">🧭 하루 2~3개 일정만</span><span class="chip">💰 1인 약 85~170만원</span></div>
 </div></header>
-<nav><div class="in"><a href="#flight">항공</a><a href="#weather">날씨·옷차림</a><a href="#plan">일정</a><a href="#food">맛집</a><a href="#hotel">호텔</a><a href="#spot">관광지</a><a href="#tips">준비물·팁</a><a href="#vote">의견 모으기</a></div></nav>
+<nav><div class="in"><a href="#flight">항공</a><a href="#weather">날씨·옷차림</a><a href="#plan">일정</a><a href="#food">맛집</a><a href="#hotel">호텔</a><a href="#spot">관광지</a><a href="#budget">경비</a><a href="#tips">준비물·팁</a><a href="#check">체크리스트</a><a href="#vote">의견 모으기</a></div></nav>
 
 <div class="wrap">
 
 <section class="grid g4" style="margin-top:28px">
-<div class="card stat"><b>2시간 10분</b><span>인천→항저우 비행 (약)</span></div>
+<div class="card stat"><b>약 2시간 15분</b><span>인천→항저우 직항 (2h05~2h35)</span></div>
 <div class="card stat"><b>−1시간</b><span>중국이 한국보다 1시간 느림</span></div>
 <div class="card stat"><b>3박 4일</b><span>수 → 토</span></div>
 <div class="card stat"><b>~2주 전</b><span>2027 춘절(2/6) 직전 · 귀성 시즌</span></div>
 </section>
 
-<section class="warn" style="margin-top:20px">
-<b>⚠ 먼저 확인할 것 (제가 검색으로 확정하지 못한 부분)</b>
+<section class="ok" style="margin-top:20px">
+<b>✅ 이번 업데이트에서 확인한 것</b>
 <ul class="clean">
-<li><b>2027년 1월 운항·시각·요금은 확정 못 했습니다.</b> 아시아나 공지에 인천–항저우 매일 운항(OZ359/360, 대한항공 KE109/110 공동운항 표기, 기간 "~2026")이 나오지만 2027년 1월 유효 여부는 미확인입니다. 예약 전 대한항공/아시아나 홈페이지에서 1/27 편을 직접 조회해 주세요.</li>
-<li><b>중국 무비자 입국</b>이 2027년에도 한국인에게 적용되는지 출발 전 확인이 필요합니다(제가 확인하지 못함). 미적용이면 비자 신청 기간을 잡아야 합니다.</li>
-<li><b>춘절(2027.2.6) 약 10일 전</b>이라 귀성 이동이 늘고 항공·호텔 요금이 오를 수 있습니다. 일찍 예약하는 편이 안전합니다.</li>
-</ul></section>
+<li><b>항공:</b> 트립닷컴에서 2026-12-08 조회한 1/27(수) 인천→항저우 직항 실시간 가격·시각을 반영했습니다. 예약 전까지 가격은 계속 바뀝니다.</li>
+<li><b>호텔:</b> 같은 날 조회한 1/27~30 3박 객실 요금 기준입니다(2인 1실).</li>
+<li><b>비자:</b> 한국인 무비자 입국 대상이라고 알려주신 내용을 반영했습니다. 체류 가능 일수·입국 서류는 출발 전 대사관 공지로 다시 확인하세요.</li>
+</ul>
+<p class="sub" style="margin:8px 0 0">⚠ <b>춘절(2027.2.6) 약 10일 전</b>이라 귀성 이동으로 요금이 오르거나 좌석이 빨리 찰 수 있습니다. 경비는 대략적인 참고용입니다.</p></section>
 
 <section id="flight">
 <h2>✈ 1. 항공권 (국적기 · 직항 · 인천 출발)</h2>
-<p class="sub">요청 조건: 1/27 당일 오전~오후 출발. 국적기 직항은 사실상 대한항공(KE)·아시아나(OZ) 공동운항 노선 한 편이 중심입니다.</p>
+<p class="sub">트립닷컴 조회(2026-12-08 기준) · 성인 1인 일반석 왕복 · 세금·유류할증료·위탁수하물 23kg 포함 표시 요금. 국적기 직항은 대한항공 편만 조회됐습니다.</p>
 <div class="planes"><figure class="ph "><img src="images/ke.jpg" alt="대한항공 에어버스 A330 (참고 이미지)" loading="lazy"><figcaption>대한항공 에어버스 A330 (참고 이미지)</figcaption></figure><figure class="ph "><img src="images/oz.jpg" alt="아시아나항공 에어버스 A350 (참고 이미지)" loading="lazy"><figcaption>아시아나항공 에어버스 A350 (참고 이미지)</figcaption></figure></div>
-<div class="grid g2">
-<div class="card"><h3>가는 편 · 1/27(수) ICN → HGH</h3>
-<table><tr><th>편명</th><th>출발(참고)</th><th>비고</th></tr>
-<tr><td>OZ359 / KE109</td><td>12:30경 <span class="tag y">미확정</span></td><td>제1여객터미널 / 한 샘플 날짜 기준 시각, 1/27 편은 재조회</td></tr>
-<tr><td>그 외 시간대</td><td>—</td><td>오전·오후 추가편 유무는 예약 사이트에서 확인</td></tr></table>
-<p class="sub" style="margin-top:8px">12:30 출발 시 도착은 현지 시각 약 13:40 예상(비행 약 2시간 10분, 시차 −1시간). 입국·이동 후 호텔 도착은 16시 전후가 현실적입니다.</p></div>
-<div class="card"><h3>오는 편 · 1/30(토) HGH → ICN</h3>
-<table><tr><th>편명</th><th>시각</th></tr><tr><td>OZ360 / KE110</td><td>조회 필요 <span class="tag y">미확정</span></td></tr></table>
-<p class="sub" style="margin-top:8px">귀국편이 오후라면 마지막 날 오전 여유 일정이 가능하고, 이른 편이면 공항 이동(약 1시간) 때문에 아침이 빠듯합니다.</p>
-<h3 style="margin-top:12px">예약 체크</h3>
-<ul class="clean"><li>단체 3인 이상이면 항공사 단체 문의로 요금 비교</li><li>수하물: 국적기는 보통 위탁 1개 포함(요금 조건 확인)</li><li>이름·여권 영문 일치 확인</li></ul></div>
+
+<div class="card best"><h3>⭐ 추천 조합 · 대한항공 직항 왕복 <span class="tag">1인 514,000원</span></h3>
+<table><tr><th>구간</th><th>편</th><th>시각</th><th>비행</th></tr>
+<tr><td>1/27(수) ICN T2 → HGH T4</td><td>대한항공</td><td><b>10:45 → 12:20</b></td><td>2시간 35분</td></tr>
+<tr><td>1/30(토) HGH T4 → ICN T2</td><td>대한항공</td><td><b>15:05 → 18:10</b></td><td>2시간 5분</td></tr></table>
+<p class="sub" style="margin:8px 0 0">현지 시각 기준(중국은 한국보다 1시간 느림). 오전 출발이라 도착 첫날 오후를 알차게 쓰고, 귀국편이 오후라 마지막 날 오전 여유가 생깁니다.</p>
+<a class="linkbtn" href="https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=hgh&ddate=2027-01-27&rdate=2027-01-30&triptype=rt&class=y&quantity=1&nonstoponly=on&locale=ko-KR&curr=KRW" target="_blank" rel="noopener">트립닷컴에서 직접 조회 ↗</a></div>
+<div class="grid g2" style="margin-top:14px">
+<div class="card"><h3>가는 편 직항 · 1/27(수) <span class="tag y">왕복 요금 기준</span></h3>
+<table><tr><th>항공사</th><th>출발→도착</th><th>요금</th></tr>
+<tr><td>중국동방항공</td><td>12:30 → 13:45</td><td>414,000원</td></tr>
+<tr><td>중국국제항공</td><td>13:35 → 15:05</td><td>439,200원</td></tr>
+<tr><td><b>대한항공</b></td><td>10:45 → 12:20</td><td>459,300원~</td></tr>
+<tr><td><b>대한항공</b></td><td>12:30 → 13:45</td><td>459,300원~</td></tr></table>
+<p class="sub" style="margin:8px 0 0">귀국편에 따라 왕복 총액이 달라집니다. 중국 항공사는 국적기가 아닙니다. 경유(1회)를 허용하면 약 326,500원부터 있지만 소요시간이 크게 늘어납니다.</p></div>
+<div class="card"><h3>오는 편 직항 · 1/30(토)</h3>
+<table><tr><th>항공사</th><th>출발→도착</th><th>가는 편 포함 왕복</th></tr>
+<tr><td><b>대한항공</b></td><td>15:05 → 18:10</td><td><b>514,000원</b></td></tr>
+<tr><td>중국국제항공</td><td>09:00 → 12:25</td><td>551,700원</td></tr>
+<tr><td>중국동방항공</td><td>08:05 → 11:25</td><td>554,600원</td></tr></table>
+<p class="sub" style="margin:8px 0 0">위 표는 대한항공 10:45 출발편을 골랐을 때의 귀국 옵션입니다.</p></div>
 </div>
 <div class="card" style="margin-top:14px"><h3>공항 → 시내</h3>
-<p style="margin:0;font-size:14.5px">항저우 샤오산(소산) 공항 → 서호 주변: <b>택시/디디 약 1시간</b>, 지하철은 환승이 필요해 짐이 많으면 비추천. 일행이 여럿이면 <b>택시 2대 또는 로컬 동료의 차량 픽업</b>이 가장 편합니다.</p></div>
+<p style="margin:0;font-size:14.5px">항저우 샤오산 공항(T4) → 서호 주변: <b>택시/디디 약 1시간</b>, 지하철은 환승이 필요해 짐이 많으면 비추천. 일행이 여럿이면 <b>택시 2대 또는 로컬 동료 픽업</b>이 가장 편합니다. 귀국일은 15:05 출발이므로 <b>오전 11:30경 호텔 출발</b>을 권합니다.</p></div>
 </section>
 
 <section id="weather">
@@ -164,9 +187,9 @@ header.hero{position:relative;min-height:420px;display:flex;align-items:flex-end
 <p class="sub">하루 핵심 2~3곳만. 비 오면 실내 일정(박물관·찻집·쇼핑몰)으로 교체 가능하게 구성했습니다. ★표시는 로컬 동료의 의견을 받을 칸입니다.</p>
 <div class="tl">
 <div class="day"><h3><span class="d">DAY 1</span>1/27(수) · 도착 &amp; 허팡거리 야경</h3><figure class="ph banner"><img src="images/hefang.jpg" alt="허팡거리(河坊街) — 첫날 저녁 산책" loading="lazy"><figcaption>허팡거리(河坊街) — 첫날 저녁 산책</figcaption></figure>
-<div class="slot"><time>12:30</time><p>인천 출발 (항공편 확정 후 조정)</p></div>
-<div class="slot"><time>14:00</time><p>항저우 도착 · 입국 · 시내 이동 <em>로컬 동료 픽업 가능?</em></p></div>
-<div class="slot"><time>16:00</time><p>호텔 체크인 · 휴식</p></div>
+<div class="slot"><time>10:45</time><p>인천 출발 · 대한항공 직항 (공항 집합 08:00 권장)</p></div>
+<div class="slot"><time>12:20</time><p>항저우 도착 · 입국 · 시내 이동 <em>로컬 동료 픽업 가능?</em></p></div>
+<div class="slot"><time>14:30</time><p>호텔 도착 · 짐 맡기고 점심 → 체크인 · 휴식</p></div>
 <div class="slot"><time>17:30</time><p>허팡거리(河坊街)·남송어가(南宋御街) 산책 · 간식 <em>야경이 예쁜 곳</em></p></div>
 <div class="slot"><time>19:00</time><p>첫 저녁: 항저우 정통 요리 <em>★ 로컬 동료 추천 식당</em></p></div></div>
 
@@ -185,8 +208,8 @@ header.hero{position:relative;min-height:420px;display:flex;align-items:flex-end
 
 <div class="day"><h3><span class="d">DAY 4</span>1/30(토) · 여유 &amp; 귀국</h3><div class="photos"><figure class="ph "><img src="images/tea.jpg" alt="룽징차 — 기념품 1순위" loading="lazy"><figcaption>룽징차 — 기념품 1순위</figcaption></figure><figure class="ph "><img src="images/ke.jpg" alt="귀국편 (참고 이미지)" loading="lazy"><figcaption>귀국편 (참고 이미지)</figcaption></figure></div>
 <div class="slot"><time>08:30</time><p>호텔 조식 · 짐 정리 · 체크아웃</p></div>
-<div class="slot"><time>10:00</time><p>가까운 곳 마지막 산책/기념품(차·실크) <em>귀국편 시각에 따라 생략</em></p></div>
-<div class="slot"><time>정오 이후</time><p>공항 이동 (출발 3시간 전 공항 도착 목표) → 귀국</p></div></div>
+<div class="slot"><time>10:00</time><p>마지막 산책 · 기념품(차·실크) 쇼핑 · 이른 점심</p></div>
+<div class="slot"><time>11:30</time><p>호텔 출발 → 샤오산 공항 (약 1시간, 출발 3시간 전 도착)</p></div><div class="slot"><time>15:05</time><p>대한항공 출발 → 18:10 인천 도착</p></div></div>
 </div>
 </section>
 
@@ -216,6 +239,19 @@ header.hero{position:relative;min-height:420px;display:flex;align-items:flex-end
 <ul class="clean"><li><b>예</b>: 진후 호텔(허팡거리점) 등 – 칭허팡 고가거리 도보 약 7분</li><li><b>우산광장 일대</b>: 우산야시장 근처, 파이브스타 베이 등</li></ul>
 <p class="sub" style="margin:8px 0 0">장점: 먹거리 풍부, 가성비. 단점: 서호까지 도보 15~25분.</p></div></div>
 </div>
+<div class="card" style="margin-top:14px"><h3>💴 트립닷컴 요금 (2026-12-08 조회 · 1/27~30 3박 · 객실 1개 총액)</h3>
+<table><tr><th>호텔</th><th>평점</th><th>3박 총액</th><th>2인 1실 1인</th></tr>
+<tr><td>하오이 호텔 (서호·남송어가 인근)</td><td>9.4</td><td>104,986원</td><td>약 52,000원</td></tr>
+<tr><td>파이브스타 베이 호텔 (후빈 용진 플라자)</td><td>9.6</td><td>105,229원</td><td>약 53,000원</td></tr>
+<tr><td>Z프라임 호텔 (후빈 옌안로)</td><td>9.3</td><td>111,032원</td><td>약 56,000원</td></tr>
+<tr><td>치위 웨스트레이크 컬처 호텔 (후빈 인타이)</td><td>9.6</td><td>158,877원</td><td>약 79,000원</td></tr>
+<tr><td>저장 호텔 (우린광장, 저장 업스케일 1위)</td><td>9.4</td><td>230,259원</td><td>약 115,000원</td></tr>
+<tr><td>중산 인터내셔널 호텔 (서호 전망)</td><td>9.5</td><td>273,356원</td><td>약 137,000원</td></tr>
+<tr><td>프렌드십 호텔 (서호 전망)</td><td>9.6</td><td>300,313원</td><td>약 150,000원</td></tr>
+<tr><td>햄튼 바이 힐튼 서호 (조식 포함)</td><td>9.6</td><td>315,875원</td><td>약 158,000원</td></tr>
+<tr><td>서호 스테이트 게스트하우스 (프리미엄)</td><td>9.7</td><td>873,822원</td><td>약 437,000원</td></tr></table>
+<p class="sub" style="margin:8px 0 0">대부분 무료 취소 표시가 있으나 조건은 예약 시 확인. 포시즌스는 이번 조회 목록에서 요금을 확인하지 못했습니다.</p>
+<a class="linkbtn" href="https://kr.trip.com/hotels/list?city=17&checkin=2027-01-27&checkout=2027-01-30&adult=2&children=0&crn=1&curr=KRW&locale=ko-KR" target="_blank" rel="noopener">트립닷컴 호텔 목록 ↗</a></div>
 <p class="sub" style="margin-top:10px">추천: 일정이 서호 중심이므로 <b>구역 A 중급</b> 또는 <b>구역 B 가성비</b>. 인원·예산 확정 후 3~4개로 압축해 투표하면 좋습니다.</p>
 </section>
 
@@ -226,16 +262,65 @@ header.hero{position:relative;min-height:420px;display:flex;align-items:flex-end
 </div>
 </section>
 
+<section id="budget">
+<h2>💰 7. 예상 경비 (1인 · 참고용)</h2>
+<p class="sub">항공·호텔은 트립닷컴 조회값, 식비·교통·입장료·기타는 일반적인 물가를 가정한 대략치입니다(1위안 ≈ 200원 안팎 가정, 환율은 출발 전 확인). 2인 1실, 3박 4일 기준.</p>
+<div class="bud">
+<div class="card"><h3>알뜰형 <span class="tot">약 85만원</span></h3>
+<div class="row"><span class="n">항공</span><span class="b"><i style="width:54%"></i></span><span class="v">46만</span></div>
+<div class="row"><span class="n">호텔</span><span class="b"><i style="width:6%"></i></span><span class="v">5만</span></div>
+<div class="row"><span class="n">식비</span><span class="b"><i style="width:24%"></i></span><span class="v">20만</span></div>
+<div class="row"><span class="n">교통</span><span class="b"><i style="width:4%"></i></span><span class="v">3만</span></div>
+<div class="row"><span class="n">입장료</span><span class="b"><i style="width:4%"></i></span><span class="v">3만</span></div>
+<div class="row"><span class="n">기타</span><span class="b"><i style="width:9%"></i></span><span class="v">8만</span></div>
+<p class="sub" style="margin:8px 0 0">후빈 인근 가성비 호텔 · 로컬 식당 위주 · 국적기 최저 요금대</p></div>
+<div class="card best"><h3>표준형 ⭐ <span class="tot">약 120만원</span></h3>
+<div class="row"><span class="n">항공</span><span class="b"><i style="width:43%"></i></span><span class="v">51만</span></div>
+<div class="row"><span class="n">호텔</span><span class="b"><i style="width:12%"></i></span><span class="v">14만</span></div>
+<div class="row"><span class="n">식비</span><span class="b"><i style="width:23%"></i></span><span class="v">28만</span></div>
+<div class="row"><span class="n">교통</span><span class="b"><i style="width:4%"></i></span><span class="v">5만</span></div>
+<div class="row"><span class="n">입장료</span><span class="b"><i style="width:6%"></i></span><span class="v">7만</span></div>
+<div class="row"><span class="n">기타</span><span class="b"><i style="width:12%"></i></span><span class="v">15만</span></div>
+<p class="sub" style="margin:8px 0 0">대한항공 직항 · 서호 전망급 호텔 · 맛집+마사지·쇼핑 약간</p></div>
+<div class="card"><h3>여유형 <span class="tot">약 170만원</span></h3>
+<div class="row"><span class="n">항공</span><span class="b"><i style="width:30%"></i></span><span class="v">51만</span></div>
+<div class="row"><span class="n">호텔</span><span class="b"><i style="width:18%"></i></span><span class="v">30만</span></div>
+<div class="row"><span class="n">식비</span><span class="b"><i style="width:24%"></i></span><span class="v">40만</span></div>
+<div class="row"><span class="n">교통</span><span class="b"><i style="width:5%"></i></span><span class="v">8만</span></div>
+<div class="row"><span class="n">입장료</span><span class="b"><i style="width:6%"></i></span><span class="v">10만</span></div>
+<div class="row"><span class="n">기타</span><span class="b"><i style="width:18%"></i></span><span class="v">30만</span></div>
+<p class="sub" style="margin:8px 0 0">1인 1실 · 고급 식당 · 송성 공연·스파·쇼핑 넉넉히</p></div>
+</div>
+<p class="sub" style="margin-top:10px">※ 호텔 항목은 알뜰형 약 5만원, 표준형 약 14만원은 2인 1실 1인 몫, 여유형 약 30만원은 1인 1실 기준입니다. 입장료는 영은사·서계습지·송성 등의 대략치이며 정확한 요금은 방문 전 확인하세요.</p>
+</section>
+
 <section id="tips">
-<h2>🧳 7. 준비물 · 현지 팁</h2>
+<h2>🧳 8. 준비물 · 현지 팁</h2>
 <div class="grid g2">
-<div class="card"><h3>꼭 챙길 것</h3><ul class="clean"><li>여권(유효기간 6개월 이상) · 비자 필요 여부 확인</li><li>해외결제 되는 카드 · 소액 현금</li><li>로밍 or eSIM, VPN/해외 지도앱 사전 점검</li><li>보조배터리(기내 휴대), 멀티어댑터</li><li>상비약, 핫팩, 립밤</li></ul></div>
+<div class="card"><h3>꼭 챙길 것</h3><ul class="clean"><li>여권(유효기간 6개월 이상) · 한국인 무비자 입국(조건 재확인)</li><li>해외결제 되는 카드 · 소액 현금</li><li>로밍 or eSIM, VPN/해외 지도앱 사전 점검</li><li>보조배터리(기내 휴대), 멀티어댑터</li><li>상비약, 핫팩, 립밤</li></ul></div>
 <div class="card"><h3>현지에서</h3><ul class="clean"><li><b>알리페이/위챗페이</b>에 해외카드 등록해두면 편함 (현금만 받는 곳은 드묾)</li><li>택시는 디디(DiDi) 앱, 로컬 동료 도움 활용</li><li>식당은 인기 점심 시간 전·후 방문</li><li>춘절 전 귀성 이동으로 도로·역이 붐빌 수 있음</li></ul></div>
 </div>
 </section>
 
+<section id="check">
+<h2>📋 9. 출발 전 체크리스트</h2>
+<p class="sub">체크 상태는 내 브라우저에만 저장됩니다.</p>
+<div class="card vote" id="checks">
+<label><input type="checkbox"> 항공권 인원 확정 후 대한항공 왕복 예약 (KE 10:45 / 15:05)</label>
+<label><input type="checkbox"> 호텔 확정·예약 (무료 취소 조건 확인)</label>
+<label><input type="checkbox"> 여권 유효기간 확인 · 무비자 입국 조건 재확인</label>
+<label><input type="checkbox"> 알리페이/위챗페이에 해외카드 등록, 소액 현금 준비</label>
+<label><input type="checkbox"> eSIM/로밍 준비 (현지에서 일부 해외 서비스 접속 제한 가능)</label>
+<label><input type="checkbox"> 디디(DiDi)·지도 앱 설치, 번역 앱 준비</label>
+<label><input type="checkbox"> 로컬 동료와 식당·픽업·3일차 코스 확정</label>
+<label><input type="checkbox"> 여행자보험 가입</label>
+<label><input type="checkbox"> 출발 1주 전 날씨 예보 확인 → 옷차림 최종 결정</label>
+<label><input type="checkbox"> 귀국일 15:05편 기준 11:30 호텔 출발 계획 공유</label>
+</div>
+</section>
+
 <section id="vote" class="card" style="margin-top:38px">
-<h2>🗳 8. 팀 의견 모으기</h2>
+<h2>🗳 10. 팀 의견 모으기</h2>
 <p class="sub">체크한 뒤 "내 선택 복사"를 눌러 단톡방에 붙여넣으세요. (체크 상태는 내 브라우저에서만 저장됩니다.)</p>
 <div class="vote" id="votes">
 <label><input type="checkbox" value="숙소: 서호 호반(A)"> 숙소는 서호 호반(A)이 좋아요</label>
@@ -245,8 +330,12 @@ header.hero{position:relative;min-height:420px;display:flex;align-items:flex-end
 <label><input type="checkbox" value="송성 공연 포함"> 송성 공연 포함</label>
 <label><input type="checkbox" value="마사지/스파 포함"> 마사지/스파 포함</label>
 <label><input type="checkbox" value="쇼핑(차·실크) 시간 확보"> 쇼핑(차·실크) 시간 확보</label>
-<label><input type="checkbox" value="가는 편: 오전 출발 선호"> 가는 편은 오전 출발 선호</label>
-<label><input type="checkbox" value="가는 편: 오후 출발 OK"> 가는 편은 오후 출발도 OK</label>
+<label><input type="checkbox" value="항공: 대한항공 KE 10:45 / 15:05 (514,000원) 찬성"> 항공은 대한항공 10:45 / 15:05 조합(1인 514,000원)에 찬성</label>
+<label><input type="checkbox" value="항공: 더 저렴한 중국 항공사 직항 고려"> 더 저렴한 중국 항공사 직항도 고려해요</label>
+<label><input type="checkbox" value="경비: 알뜰형(약 85만원)"> 경비는 알뜰형(약 85만원)</label>
+<label><input type="checkbox" value="경비: 표준형(약 120만원)"> 경비는 표준형(약 120만원)</label>
+<label><input type="checkbox" value="경비: 여유형(약 170만원)"> 경비는 여유형(약 170만원)</label>
+
 </div>
 <textarea id="memo" placeholder="추가 의견 (가고 싶은 곳, 못 먹는 음식, 예산 등)"></textarea>
 <p style="margin-top:10px"><button id="copy">내 선택 복사</button> <span id="msg" class="sub"></span></p>
@@ -256,7 +345,8 @@ header.hero{position:relative;min-height:420px;display:flex;align-items:flex-end
 <p><b>📷 사진 출처</b> (Wikimedia Commons, 각 라이선스 조건에 따라 사용)</p>
 <div class="credits"><div>메인: <a href="https://commons.wikimedia.org/wiki/File:20260424_West_Lake_and_Hangzhou_Skyline.jpg">Windmemories</a>, CC BY-SA 4.0</div><div>대한항공 A330: <a href="https://commons.wikimedia.org/wiki/File:Korean_Air_Airbus_A330_landing.jpg">Ulrich Latzenhofer from Perchtoldsdorf, Österreich</a>, CC BY-SA 2.0</div><div>아시아나 A350: <a href="https://commons.wikimedia.org/wiki/File:(KOR-Incheon)_Asiana_Airlines_Airbus_A350-941_HL8360_@_RKSI_2026-06-04.jpg">S5A-0043</a>, CC BY 4.0</div><div>서호: <a href="https://commons.wikimedia.org/wiki/File:West_Lake,_Hangzhou_(Wanzi_Pavilion).jpg">Sekino Tadashi</a>, Public domain</div><div>단교: <a href="https://commons.wikimedia.org/wiki/File:Broken_Bridge_(Hangzhou)_20250505.jpg">Suicasmo</a>, CC0</div><div>뇌봉탑: <a href="https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_20240729_103559.jpg">HoweyYuan</a>, CC BY-SA 4.0</div><div>영은사: <a href="https://commons.wikimedia.org/wiki/File:Lingyin_Temple,_Hangzhou_20161003.jpg">Tyg728</a>, CC BY-SA 4.0</div><div>룽징차 마을: <a href="https://commons.wikimedia.org/wiki/File:Longjing_Tea_field,_Dragon_Well_area,_Meijiawu_China.jpg">Peter K Burian</a>, CC BY-SA 4.0</div><div>서계습지: <a href="https://commons.wikimedia.org/wiki/File:Xixi_National_Wetland_Park_West_20161003.jpg">Tyg728</a>, CC BY-SA 4.0</div><div>허팡거리: <a href="https://commons.wikimedia.org/wiki/File:Hefang_Street,_Hangzhou.jpg">钉钉</a>, CC BY-SA 4.0</div><div>공신교: <a href="https://commons.wikimedia.org/wiki/File:20231122_Gongchen_Bridge_02.jpg">Windmemories</a>, CC BY-SA 4.0</div><div>송성: <a href="https://commons.wikimedia.org/wiki/File:Night_in_%22SongCheng%22,_Hang_Zhou,_China.jpg">Wangming1992</a>, CC BY-SA 3.0</div><div>쑤디: <a href="https://commons.wikimedia.org/wiki/File:Su_Causeway,_West_Lake.jpg">钉钉</a>, CC BY-SA 4.0</div><div>동파육: <a href="https://commons.wikimedia.org/wiki/File:Dongpo_pork_(a_Hangzhou_dish).jpg">Pauloleong2002</a>, CC BY-SA 4.0</div><div>서호초어: <a href="https://commons.wikimedia.org/wiki/File:West_Lake_Fish_in_Vinegar_Gravy.jpg">Zheng Zhou</a>, CC BY-SA 4.0</div><div>룽징새우: <a href="https://commons.wikimedia.org/wiki/File:Longjing_prawns_in_Hangzhou_Restaurant_2015-07.JPG">猫猫的日记本</a>, CC BY-SA 4.0</div><div>거지닭: <a href="https://commons.wikimedia.org/wiki/File:Beggar%27s_Chicken_(_%E5%8F%AB%E5%8C%96%E9%9B%9E).jpg">NeoBatfreak</a>, CC BY-SA 4.0</div><div>편아천: <a href="https://commons.wikimedia.org/wiki/File:Pian%27erchuan_noodles_at_Kuiyuanguan_(20190807110615).jpg">N509FZ</a>, CC BY-SA 4.0</div><div>누외루: <a href="https://commons.wikimedia.org/wiki/File:Louwailou_20230716_122700.jpg">User:CatOnMars</a>, CC BY-SA 4.0</div><div>지미관: <a href="https://commons.wikimedia.org/wiki/File:Zhi_Wei_Guan,_Longjing_Shrimps.jpg">Gu0427</a>, CC BY-SA 4.0</div><div>포시즌스: <a href="https://commons.wikimedia.org/wiki/File:Four_Seasons_Hotel_Hangzhou_West_Lake_20201001.jpg">Nat4Eben</a>, CC BY-SA 4.0</div><div>룽징차: <a href="https://commons.wikimedia.org/wiki/File:Longjing_tea_leaves.jpg">Gary Stevens</a>, CC BY 2.0</div></div>
 <p>참고 자료: <a href="https://www.travelchinaguide.com/cityguides/zhejiang/hangzhou/weather-january.htm">Hangzhou Weather in January</a> · <a href="https://www.chinahighlights.com/hangzhou/weather/january.htm">China Highlights</a> · <a href="https://m.flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944">아시아나 운항 스케줄 공지</a> · <a href="https://www.thechinajourney.com/ko/%ed%95%ad%ec%a0%80%ec%9a%b0%ec%97%90%ec%84%9c-%eb%ac%b4%ec%97%87%ec%9d%84-%eb%a8%b9%ec%9d%84%ea%b9%8c%ec%9a%94/">항저우 음식 가이드</a> · <a href="https://www.wanderinchina.com/ko/destinations/hangzhou/west-lake/accommodation/">서호 숙소 가이드</a></p>
-<p>※ 항공 스케줄·요금·비자·영업시간은 확정 정보가 아니며 예약 전 공식 채널에서 확인해야 합니다. 식당·관광지 구성은 일반 정보 기반 제안으로, 로컬 동료의 의견으로 최종 확정하세요.</p>
+<p>항공·호텔 요금: <a href="https://kr.trip.com/flights/showfarefirst?dcity=sel&acity=hgh&ddate=2027-01-27&rdate=2027-01-30&triptype=rt&class=y&quantity=1&nonstoponly=on&locale=ko-KR&curr=KRW">트립닷컴</a> 2026-12-08 조회값(수시로 변동).</p>
+<p>※ 항공 요금·호텔 요금·영업시간은 확정 정보가 아니며 예약 전 공식 채널에서 확인해야 합니다. 식당·관광지 구성은 일반 정보 기반 제안으로, 로컬 동료의 의견으로 최종 확정하세요.</p>
 </footer>
 </div>
 <script>
@@ -271,6 +361,9 @@ if(memo.value.trim())t+='\n의견: '+memo.value.trim();
 var m=document.getElementById('msg');
 try{navigator.clipboard.writeText(t).then(function(){m.textContent='복사됨!'},function(){m.textContent='복사 실패'})}catch(e){m.textContent='복사 실패'}
 });
+var CK='hz27-check',cb=document.querySelectorAll('#checks input');
+try{var c=JSON.parse(localStorage.getItem(CK)||'[]');cb.forEach(function(b,i){b.checked=!!c[i]})}catch(e){}
+cb.forEach(function(b){b.addEventListener('change',function(){try{localStorage.setItem(CK,JSON.stringify([].map.call(cb,function(x){return x.checked})))}catch(e){}})});
 })();
 </script>
 </body>
