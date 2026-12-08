@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>항저우 3박4일 여행 기획안 (2027.1.27–30)</title>
+<meta name="claude:search" content="2027년 1월 27~30일 동료들과 가는 항저우 3박 4일 여행 기획 인포그래픽. 항공 후보, 날씨와 옷차림, 일자별 일정, 맛집, 호텔 후보, 관광지, 팀 의견 체크리스트를 한 페이지에 정리했다. 여행 계획서, 여행 가이드북 느낌의 녹색 톤 레이아웃.">
+<style>
+:root{--g:#1f6f5c;--g2:#2f8f77;--ink:#1d2a27;--mut:#5d6b67;--bg:#f4f7f5;--card:#fff;--ac:#e8a33d;--red:#c8453b;--line:#dbe5e0}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Pretendard","Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.wrap{max-width:1040px;margin:0 auto;padding:0 18px 60px}
+header.hero{background:linear-gradient(135deg,#17594a,#2f8f77 60%,#7bbf9f);color:#fff;padding:44px 18px 56px}
+.hero .in{max-width:1040px;margin:0 auto}
+.hero small{letter-spacing:.2em;opacity:.85}
+.hero h1{font-size:clamp(28px,5vw,46px);margin:8px 0 6px}
+.hero p{margin:0;opacity:.92}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:99px;font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:rgba(244,247,245,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .in{max-width:1040px;margin:0 auto;padding:8px 18px;display:flex;gap:6px;overflow-x:auto}
+nav a{white-space:nowrap;text-decoration:none;color:var(--g);font-size:14px;padding:6px 12px;border-radius:99px;font-weight:600}
+nav a:hover{background:#e3efe9}
+section{margin-top:38px}
+h2{font-size:24px;margin:0 0 4px;color:var(--g)}
+.sub{color:var(--mut);margin:0 0 16px;font-size:14px}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.g3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.card h3{margin:0 0 6px;font-size:17px}
+.stat{text-align:center}
+.stat b{display:block;font-size:30px;color:var(--g)}
+.stat span{font-size:13px;color:var(--mut)}
+.warn{background:#fff6e6;border:1px solid #f0d49b;border-radius:14px;padding:14px 16px;font-size:14px}
+.warn b{color:#9a5b00}
+.tag{display:inline-block;font-size:12px;padding:2px 9px;border-radius:99px;background:#e3efe9;color:var(--g);margin-right:4px;font-weight:600}
+.tag.r{background:#fbe5e2;color:var(--red)}.tag.y{background:#fdf0d5;color:#9a5b00}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#eaf2ee;color:var(--g)}
+.tl{position:relative;margin-left:10px;border-left:3px solid var(--g2);padding-left:20px}
+.day{margin-bottom:22px}
+.day h3{margin:0;color:var(--g);font-size:19px}
+.day h3 .d{display:inline-block;background:var(--g);color:#fff;border-radius:8px;padding:2px 10px;margin-right:8px;font-size:14px}
+.slot{display:flex;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+.slot:last-child{border:0}
+.slot time{flex:0 0 74px;font-weight:700;color:var(--g2);font-size:14px}
+.slot p{margin:0;font-size:14.5px}
+.slot em{color:var(--mut);font-style:normal;font-size:13px}
+.bar{height:10px;border-radius:6px;background:#e3efe9;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--g2),var(--ac))}
+.temp{display:flex;align-items:flex-end;gap:10px;height:120px;margin-top:8px}
+.temp div{flex:1;text-align:center;font-size:12px}
+.temp i{display:block;margin:0 auto 4px;width:70%;border-radius:8px 8px 0 0;background:linear-gradient(#e8a33d,#2f8f77)}
+ul.clean{margin:6px 0 0;padding-left:18px}
+ul.clean li{margin:3px 0;font-size:14.5px}
+.vote label{display:flex;gap:8px;align-items:flex-start;padding:6px 0;font-size:14.5px;cursor:pointer}
+.vote input{margin-top:4px;width:17px;height:17px;accent-color:var(--g)}
+button{font:inherit;background:var(--g);color:#fff;border:0;border-radius:10px;padding:9px 16px;cursor:pointer;font-weight:600}
+button:hover{background:#17594a}
+textarea{width:100%;min-height:90px;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;margin-top:8px}
+footer{margin-top:40px;font-size:12.5px;color:var(--mut)}
+footer a{color:var(--g)}
+@media(max-width:560px){.slot time{flex-basis:60px}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="in">
+<small>HANGZHOU · 杭州 · TRIP PROPOSAL</small>
+<h1>항저우 3박 4일, 서호에서 쉬엄쉬엄</h1>
+<p>2027년 1월 27일(수) – 30일(토) · 동료 여행 · 비패키지 자유일정 · 현지 로컬 동료 합류</p>
+<div class="chips"><span class="chip">✈ 인천 → 항저우 직항</span><span class="chip">🌡 낮 8~10°C / 밤 1~3°C</span><span class="chip">🍜 동파육 · 서호초어 · 항저우 면요리</span><span class="chip">🧭 하루 2~3개 일정만</span></div>
+</div></header>
+<nav><div class="in"><a href="#flight">항공</a><a href="#weather">날씨·옷차림</a><a href="#plan">일정</a><a href="#food">맛집</a><a href="#hotel">호텔</a><a href="#spot">관광지</a><a href="#tips">준비물·팁</a><a href="#vote">의견 모으기</a></div></nav>
+
+<div class="wrap">
+
+<section class="grid g4" style="margin-top:28px">
+<div class="card stat"><b>2시간 10분</b><span>인천→항저우 비행 (약)</span></div>
+<div class="card stat"><b>−1시간</b><span>중국이 한국보다 1시간 느림</span></div>
+<div class="card stat"><b>3박 4일</b><span>수 → 토</span></div>
+<div class="card stat"><b>~2주 전</b><span>2027 춘절(2/6) 직전 · 귀성 시즌</span></div>
+</section>
+
+<section class="warn" style="margin-top:20px">
+<b>⚠ 먼저 확인할 것 (제가 검색으로 확정하지 못한 부분)</b>
+<ul class="clean">
+<li><b>2027년 1월 운항·시각·요금은 확정 못 했습니다.</b> 아시아나 공지에 인천–항저우 매일 운항(OZ359/360, 대한항공 KE109/110 공동운항 표기, 기간 "~2026")이 나오지만 2027년 1월 유효 여부는 미확인입니다. 예약 전 대한항공/아시아나 홈페이지에서 1/27 편을 직접 조회해 주세요.</li>
+<li><b>중국 무비자 입국</b>이 2027년에도 한국인에게 적용되는지 출발 전 확인이 필요합니다(제가 확인하지 못함). 미적용이면 비자 신청 기간을 잡아야 합니다.</li>
+<li><b>춘절(2027.2.6) 약 10일 전</b>이라 귀성 이동이 늘고 항공·호텔 요금이 오를 수 있습니다. 일찍 예약하는 편이 안전합니다.</li>
+</ul></section>
+
+<section id="flight">
+<h2>✈ 1. 항공권 (국적기 · 직항 · 인천 출발)</h2>
+<p class="sub">요청 조건: 1/27 당일 오전~오후 출발. 국적기 직항은 사실상 대한항공(KE)·아시아나(OZ) 공동운항 노선 한 편이 중심입니다.</p>
+<div class="grid g2">
+<div class="card"><h3>가는 편 · 1/27(수) ICN → HGH</h3>
+<table><tr><th>편명</th><th>출발(참고)</th><th>비고</th></tr>
+<tr><td>OZ359 / KE109</td><td>12:30경 <span class="tag y">미확정</span></td><td>제1여객터미널 / 한 샘플 날짜 기준 시각, 1/27 편은 재조회</td></tr>
+<tr><td>그 외 시간대</td><td>—</td><td>오전·오후 추가편 유무는 예약 사이트에서 확인</td></tr></table>
+<p class="sub" style="margin-top:8px">12:30 출발 시 도착은 현지 시각 약 13:40 예상(비행 약 2시간 10분, 시차 −1시간). 입국·이동 후 호텔 도착은 16시 전후가 현실적입니다.</p></div>
+<div class="card"><h3>오는 편 · 1/30(토) HGH → ICN</h3>
+<table><tr><th>편명</th><th>시각</th></tr><tr><td>OZ360 / KE110</td><td>조회 필요 <span class="tag y">미확정</span></td></tr></table>
+<p class="sub" style="margin-top:8px">귀국편이 오후라면 마지막 날 오전 여유 일정이 가능하고, 이른 편이면 공항 이동(약 1시간) 때문에 아침이 빠듯합니다.</p>
+<h3 style="margin-top:12px">예약 체크</h3>
+<ul class="clean"><li>단체 3인 이상이면 항공사 단체 문의로 요금 비교</li><li>수하물: 국적기는 보통 위탁 1개 포함(요금 조건 확인)</li><li>이름·여권 영문 일치 확인</li></ul></div>
+</div>
+<div class="card" style="margin-top:14px"><h3>공항 → 시내</h3>
+<p style="margin:0;font-size:14.5px">항저우 샤오산(소산) 공항 → 서호 주변: <b>택시/디디 약 1시간</b>, 지하철은 환승이 필요해 짐이 많으면 비추천. 일행이 여럿이면 <b>택시 2대 또는 로컬 동료의 차량 픽업</b>이 가장 편합니다.</p></div>
+</section>
+
+<section id="weather">
+<h2>🌡 2. 날씨 · 옷차림</h2>
+<p class="sub">여러 기후 자료의 1월 평균 범위입니다. 출발 1주 전 예보를 꼭 다시 확인하세요.</p>
+<div class="grid g2">
+<div class="card"><h3>1월 평균 (자료별로 약간씩 다름)</h3>
+<div class="temp">
+<div><i style="height:90px"></i>낮 최고<br><b>8~10°C</b></div>
+<div><i style="height:40px;background:linear-gradient(#7bbf9f,#2f8f77)"></i>밤 최저<br><b>1~3°C</b></div>
+<div><i style="height:72px;background:linear-gradient(#9ec5e8,#4a7fb0)"></i>강수량<br><b>약 73~75mm</b></div>
+<div><i style="height:60px;background:linear-gradient(#b7c4c0,#7b8a86)"></i>비/눈 날<br><b>약 12일</b></div>
+</div>
+<ul class="clean"><li>흐리고 가랑비 오는 날이 많고, 눈은 드묾(진눈깨비 1~2일)</li><li><b>습도가 높아 체감은 더 춥고</b>, 건물 안에 중앙난방이 없는 곳이 많음</li><li>일몰은 17시 30분 전후 → 야외 일정은 오후 4시 전 마무리</li></ul></div>
+<div class="card"><h3>👕 옷차림 가이드</h3>
+<ul class="clean">
+<li><b>겉옷</b>: 롱패딩 또는 두꺼운 코트 (방풍·방수면 최고)</li>
+<li><b>이너</b>: 히트텍류 기능성 내의 + 니트, 겹겹이 레이어링</li>
+<li><b>소품</b>: 목도리·장갑·비니, 핫팩(편의점·약국 구입 가능)</li>
+<li><b>신발</b>: 방수 되는 편한 워킹화 (하루 1만 보 이상)</li>
+<li><b>우산</b>: 접이식 필수</li>
+<li><b>실내</b>: 식당·호텔이 춥거나 반대로 건조 → 벗기 쉬운 옷, 립밤·핸드크림</li>
+</ul></div>
+</div>
+</section>
+
+<section id="plan">
+<h2>🗓 3. 4일 일정 제안 (느슨한 자유일정)</h2>
+<p class="sub">하루 핵심 2~3곳만. 비 오면 실내 일정(박물관·찻집·쇼핑몰)으로 교체 가능하게 구성했습니다. ★표시는 로컬 동료의 의견을 받을 칸입니다.</p>
+<div class="tl">
+<div class="day"><h3><span class="d">DAY 1</span>1/27(수) · 도착 &amp; 허팡거리 야경</h3>
+<div class="slot"><time>12:30</time><p>인천 출발 (항공편 확정 후 조정)</p></div>
+<div class="slot"><time>14:00</time><p>항저우 도착 · 입국 · 시내 이동 <em>로컬 동료 픽업 가능?</em></p></div>
+<div class="slot"><time>16:00</time><p>호텔 체크인 · 휴식</p></div>
+<div class="slot"><time>17:30</time><p>허팡거리(河坊街)·남송어가(南宋御街) 산책 · 간식 <em>야경이 예쁜 곳</em></p></div>
+<div class="slot"><time>19:00</time><p>첫 저녁: 항저우 정통 요리 <em>★ 로컬 동료 추천 식당</em></p></div></div>
+
+<div class="day"><h3><span class="d">DAY 2</span>1/28(목) · 서호 &amp; 영은사</h3>
+<div class="slot"><time>09:30</time><p>서호(西湖) 산책: 단교(斷橋) → 백제 → 고산 / 쑤디(蘇堤) 중 택1</p></div>
+<div class="slot"><time>12:00</time><p>서호 주변 점심 (동파육 · 서호초어)</p></div>
+<div class="slot"><time>14:00</time><p>영은사(靈隱寺) · 비래봉 (사찰, 소요 2시간)</p></div>
+<div class="slot"><time>16:30</time><p>룽징차 마을(용정촌/매가오) 찻집에서 차 한잔 <em>일몰 전 귀가</em></p></div>
+<div class="slot"><time>19:00</time><p>저녁 + 가벼운 마사지 or 카페 <em>★ 로컬 추천</em></p></div></div>
+
+<div class="day"><h3><span class="d">DAY 3</span>1/29(금) · 로컬 데이</h3>
+<div class="slot"><time>10:00</time><p>선택 A) 서계습지(西溪濕地) 배 타고 산책 · 선택 B) 대운하 공신교·샤오허 거리(小河直街) 로컬 동네</p></div>
+<div class="slot"><time>13:00</time><p>점심: 현지인 단골 국수/요리 <em>★ 로컬 동료에게 맡기기</em></p></div>
+<div class="slot"><time>15:00</time><p>자유시간 — 쇼핑(실크·차), 카페, 마사지, 호텔 휴식</p></div>
+<div class="slot"><time>19:00</time><p>송성(宋城) 공연 or 우산야시장 · 마지막 만찬 <em>동료 투표</em></p></div></div>
+
+<div class="day"><h3><span class="d">DAY 4</span>1/30(토) · 여유 &amp; 귀국</h3>
+<div class="slot"><time>08:30</time><p>호텔 조식 · 짐 정리 · 체크아웃</p></div>
+<div class="slot"><time>10:00</time><p>가까운 곳 마지막 산책/기념품(차·실크) <em>귀국편 시각에 따라 생략</em></p></div>
+<div class="slot"><time>정오 이후</time><p>공항 이동 (출발 3시간 전 공항 도착 목표) → 귀국</p></div></div>
+</div>
+</section>
+
+<section id="food">
+<h2>🍜 4. 먹거리 · 맛집 후보</h2>
+<p class="sub">관광객용·로컬용을 섞었습니다. 영업시간·가격·휴무(춘절 전후 포함)는 방문 전 지도 앱으로 확인하세요.</p>
+<div class="grid g3">
+<div class="card"><h3>🥘 대표 요리 4가지</h3><ul class="clean"><li><b>동파육(東坡肉)</b> – 항저우의 얼굴</li><li><b>서호초어(西湖醋魚)</b> – 새콤달콤 생선, 농어 업그레이드 추천</li><li><b>거지닭(叫花鷄)</b></li><li><b>룽징새우(龍井蝦仁)</b> – 용정차 향 새우볶음</li></ul></div>
+<div class="card"><h3>🏮 정통 · 유명 식당</h3><ul class="clean"><li><b>누외루(樓外樓)</b> – 서호 고산 인근 170년 노포, 점심엔 대기가 김(일찍 방문)</li><li><b>지미관(知味觀)</b> – 항저우 간식·딤섬 노포</li><li><b>외파가(外婆家)</b> – 가성비 좋은 현대식 체인</li></ul><span class="tag y">영업정보 재확인</span></div>
+<div class="card"><h3>🍢 로컬·간식</h3><ul class="clean"><li><b>규원관(奎元館)·신풍소흘</b> 등 로컬 국수/소흘 맛집</li><li>허팡거리 길거리 간식, 우산야시장</li><li>룽징차 + 찻집 다과</li></ul><span class="tag">★ 로컬 동료 단골집 우선</span></div>
+</div>
+<p class="sub" style="margin-top:10px">※ 식당명은 일반적으로 알려진 항저우 대표 후보이며, 이번 검색에서 개별 평점/영업시간은 확인하지 못했습니다.</p>
+</section>
+
+<section id="hotel">
+<h2>🏨 5. 호텔 후보</h2>
+<p class="sub">입지 기준으로 두 구역을 비교하세요. 가격은 예약일에 따라 달라 별도 조회가 필요합니다.</p>
+<div class="grid g2">
+<div class="card"><h3>구역 A · 서호 호반 <span class="tag">산책·야경 ◎</span></h3>
+<ul class="clean"><li><b>고급</b>: 포시즌스 웨스트레이크, 샹그릴라 항저우</li><li><b>중급·가성비</b>: 햄프턴 바이 힐튼 서호 호반, 중산 인터내셔널(서호 도보 10분)</li></ul>
+<p class="sub" style="margin:8px 0 0">장점: 서호·호빈 상권 도보권. 단점: 동급 대비 가격↑.</p></div>
+<div class="card"><h3>구역 B · 허팡거리/칭허팡 <span class="tag">먹거리·야경 ◎</span></h3>
+<ul class="clean"><li><b>예</b>: 진후 호텔(허팡거리점) 등 – 칭허팡 고가거리 도보 약 7분</li><li><b>우산광장 일대</b>: 우산야시장 근처, 파이브스타 베이 등</li></ul>
+<p class="sub" style="margin:8px 0 0">장점: 먹거리 풍부, 가성비. 단점: 서호까지 도보 15~25분.</p></div>
+</div>
+<p class="sub" style="margin-top:10px">추천: 일정이 서호 중심이므로 <b>구역 A 중급</b> 또는 <b>구역 B 가성비</b>. 인원·예산 확정 후 3~4개로 압축해 투표하면 좋습니다.</p>
+</section>
+
+<section id="spot">
+<h2>🏞 6. 관광지 한눈에</h2>
+<div class="grid g3">
+<div class="card"><h3>서호 (西湖)</h3><span class="tag">필수</span><p style="font-size:14px;margin:6px 0 0">유네스코 문화경관. 겨울 호수는 한적하고 안개 낀 풍경이 일품. 자전거보다 도보·전동 유람선.</p></div>
+<div class="card"><h3>영은사 (靈隱寺)</h3><span class="tag">사찰</span><p style="font-size:14px;margin:6px 0 0">1,700년 고찰, 비래봉 석굴. 입장권 사전 확인.</p></div>
+<div class="card"><h3>룽징차 마을</h3><span class="tag">차 문화</span><p style="font-size:14px;margin:6px 0 0">1월엔 찻잎 수확 철이 아니지만 찻집 분위기가 좋음.</p></div>
+<div class="card"><h3>서계습지</h3><span class="tag">힐링</span><p style="font-size:14px;margin:6px 0 0">운하와 습지 배 투어. 겨울엔 풍경이 고요함.</p></div>
+<div class="card"><h3>대운하·샤오허거리</h3><span class="tag">로컬</span><p style="font-size:14px;margin:6px 0 0">공신교 일대. 현지인 동네 분위기, 카페와 소박한 식당.</p></div>
+<div class="card"><h3>허팡거리·남송어가</h3><span class="tag">야경·간식</span><p style="font-size:14px;margin:6px 0 0">첫날 저녁에 알맞은 가벼운 코스.</p></div>
+<div class="card"><h3>송성(宋城) 공연</h3><span class="tag y">선택</span><p style="font-size:14px;margin:6px 0 0">송나라 테마 대형 공연. 호불호 있음 → 투표.</p></div>
+<div class="card"><h3>실크·차 쇼핑</h3><span class="tag y">선택</span><p style="font-size:14px;margin:6px 0 0">룽징차, 실크 제품. 기념품은 로컬 동료와 함께 구입 권장.</p></div>
+<div class="card"><h3>☔ 우천 대체</h3><span class="tag r">Plan B</span><p style="font-size:14px;margin:6px 0 0">박물관, 찻집, 쇼핑몰(인타이), 마사지·스파.</p></div>
+</div>
+</section>
+
+<section id="tips">
+<h2>🧳 7. 준비물 · 현지 팁</h2>
+<div class="grid g2">
+<div class="card"><h3>꼭 챙길 것</h3><ul class="clean"><li>여권(유효기간 6개월 이상) · 비자 필요 여부 확인</li><li>해외결제 되는 카드 · 소액 현금</li><li>로밍 or eSIM, VPN/해외 지도앱 사전 점검</li><li>보조배터리(기내 휴대), 멀티어댑터</li><li>상비약, 핫팩, 립밤</li></ul></div>
+<div class="card"><h3>현지에서</h3><ul class="clean"><li><b>알리페이/위챗페이</b>에 해외카드 등록해두면 편함 (현금만 받는 곳은 드묾)</li><li>택시는 디디(DiDi) 앱, 로컬 동료 도움 활용</li><li>식당은 인기 점심 시간 전·후 방문</li><li>춘절 전 귀성 이동으로 도로·역이 붐빌 수 있음</li></ul></div>
+</div>
+</section>
+
+<section id="vote" class="card" style="margin-top:38px">
+<h2>🗳 8. 팀 의견 모으기</h2>
+<p class="sub">체크한 뒤 "내 선택 복사"를 눌러 단톡방에 붙여넣으세요. (체크 상태는 내 브라우저에서만 저장됩니다.)</p>
+<div class="vote" id="votes">
+<label><input type="checkbox" value="숙소: 서호 호반(A)"> 숙소는 서호 호반(A)이 좋아요</label>
+<label><input type="checkbox" value="숙소: 허팡/칭허팡(B)"> 숙소는 허팡거리 쪽(B) 가성비가 좋아요</label>
+<label><input type="checkbox" value="Day3: 서계습지"> 3일차는 서계습지</label>
+<label><input type="checkbox" value="Day3: 대운하·샤오허거리"> 3일차는 대운하·샤오허거리</label>
+<label><input type="checkbox" value="송성 공연 포함"> 송성 공연 포함</label>
+<label><input type="checkbox" value="마사지/스파 포함"> 마사지/스파 포함</label>
+<label><input type="checkbox" value="쇼핑(차·실크) 시간 확보"> 쇼핑(차·실크) 시간 확보</label>
+<label><input type="checkbox" value="가는 편: 오전 출발 선호"> 가는 편은 오전 출발 선호</label>
+<label><input type="checkbox" value="가는 편: 오후 출발 OK"> 가는 편은 오후 출발도 OK</label>
+</div>
+<textarea id="memo" placeholder="추가 의견 (가고 싶은 곳, 못 먹는 음식, 예산 등)"></textarea>
+<p style="margin-top:10px"><button id="copy">내 선택 복사</button> <span id="msg" class="sub"></span></p>
+</section>
+
+<footer>
+<p>참고 자료: <a href="https://www.travelchinaguide.com/cityguides/zhejiang/hangzhou/weather-january.htm">Hangzhou Weather in January</a> · <a href="https://www.chinahighlights.com/hangzhou/weather/january.htm">China Highlights</a> · <a href="https://m.flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202309150001942944">아시아나 운항 스케줄 공지</a> · <a href="https://www.thechinajourney.com/ko/%ed%95%ad%ec%a0%80%ec%9a%b0%ec%97%90%ec%84%9c-%eb%ac%b4%ec%97%87%ec%9d%84-%eb%a8%b9%ec%9d%84%ea%b9%8c%ec%9a%94/">항저우 음식 가이드</a> · <a href="https://www.wanderinchina.com/ko/destinations/hangzhou/west-lake/accommodation/">서호 숙소 가이드</a></p>
+<p>※ 항공 스케줄·요금·비자·영업시간은 확정 정보가 아니며 예약 전 공식 채널에서 확인해야 합니다. 식당·관광지 구성은 일반 정보 기반 제안으로, 로컬 동료의 의견으로 최종 확정하세요.</p>
+</footer>
+</div>
+<script>
+(function(){
+var K='hz27-votes',boxes=document.querySelectorAll('#votes input'),memo=document.getElementById('memo');
+try{var s=JSON.parse(localStorage.getItem(K)||'{}');boxes.forEach(function(b){b.checked=!!s[b.value]});memo.value=s._memo||''}catch(e){}
+function save(){try{var s={};boxes.forEach(function(b){if(b.checked)s[b.value]=1});s._memo=memo.value;localStorage.setItem(K,JSON.stringify(s))}catch(e){}}
+boxes.forEach(function(b){b.addEventListener('change',save)});memo.addEventListener('input',save);
+document.getElementById('copy').addEventListener('click',function(){
+var t='[항저우 여행 내 선택]\n';boxes.forEach(function(b){if(b.checked)t+='- '+b.value+'\n'});
+if(memo.value.trim())t+='\n의견: '+memo.value.trim();
+var m=document.getElementById('msg');
+try{navigator.clipboard.writeText(t).then(function(){m.textContent='복사됨!'},function(){m.textContent='복사 실패'})}catch(e){m.textContent='복사 실패'}
+});
+})();
+</script>
+</body>
+</html>
